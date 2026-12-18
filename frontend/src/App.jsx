@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:8000";
+const API = import.meta.env.PROD ? "/api" : "http://localhost:8001";
+
 
 const STARTER_PROMPTS = [
   {
